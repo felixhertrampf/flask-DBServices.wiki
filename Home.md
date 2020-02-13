@@ -1,6 +1,6 @@
 Welcome to the flask-DBServices wiki!
 
-The Flask DB Services:
+The Flask DB Services take at least the db object (SQlALchemy) and often a model. Boilerplate code gets reduced
 
 **DBService(db)**
 * Base class for simple CRUD operations

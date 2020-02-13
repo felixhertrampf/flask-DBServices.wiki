@@ -1,6 +1,7 @@
 Welcome to the flask-DBServices wiki!
 
 The Flask DB Services:
+
 **DBService(db)**
 * Base class for simple CRUD operations
 
